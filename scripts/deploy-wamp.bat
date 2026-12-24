@@ -5,7 +5,7 @@ rem
 rem Run it from a Command Prompt (not by double-click, so you can read any error):
 rem     scripts\deploy-wamp.bat
 rem or, the very first time, before the folder exists:
-rem     curl -L -o deploy-wamp.bat https://raw.githubusercontent.com/tristanleboss/NEW-NAME/claude/beautiful-newton-rc2vmh/scripts/deploy-wamp.bat
+rem     curl -L -o deploy-wamp.bat https://raw.githubusercontent.com/tristanleboss/idees/claude/beautiful-newton-rc2vmh/scripts/deploy-wamp.bat
 rem
 rem Needs git, PHP and Composer on the PATH. WAMP's PHP is not on the PATH by default:
 rem add C:\wamp64\bin\php\php8.3.28 to it (Windows > Environment Variables), or edit PHP_DIR.
@@ -13,7 +13,7 @@ rem ---------------------------------------------------------------------------
 setlocal
 set TARGET=C:\wamp64\www\idees
 set BRANCH=claude/beautiful-newton-rc2vmh
-set REPO=https://github.com/tristanleboss/NEW-NAME
+set REPO=https://github.com/tristanleboss/idees
 set PHP_DIR=C:\wamp64\bin\php\php8.3.28
 
 if exist "%PHP_DIR%\php.exe" set PATH=%PHP_DIR%;%PATH%

@@ -105,7 +105,7 @@ The GitHub branch stays the single source of truth; the WAMP install is just a c
 2. **Install** into `C:\wamp64\www\idees` with the bundled script (needs git and Composer on the
    PATH; the script adds WAMP's PHP for you):
    ```bat
-   curl -L -o deploy-wamp.bat https://raw.githubusercontent.com/tristanleboss/NEW-NAME/claude/beautiful-newton-rc2vmh/scripts/deploy-wamp.bat
+   curl -L -o deploy-wamp.bat https://raw.githubusercontent.com/tristanleboss/idees/claude/beautiful-newton-rc2vmh/scripts/deploy-wamp.bat
    deploy-wamp.bat
    ```
    Run it again at any time to update: it pulls, runs `composer install`, applies migrations and
